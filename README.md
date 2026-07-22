@@ -1,4 +1,14 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SHOP-CO Store
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/JuzzJoel/joel-olajiire/master/public/covers/shop.co.jpg" alt="SHOP-CO Store Screenshot" width="800" />
+</p>
+
+A modern e-commerce frontend built with Next.js, Tailwind CSS, and TypeScript.
+
+**Live Demo:** [https://shop-co-amani.vercel.app/](https://shop-co-amani.vercel.app/)
+
+---
 
 ## Getting Started
 
