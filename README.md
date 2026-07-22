@@ -1,7 +1,7 @@
 # SHOP-CO Store
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/JuzzJoel/joel-olajiire/master/public/covers/shop.co.jpg" alt="SHOP-CO Store Screenshot" width="800" />
+  <img src="cover.jpg" alt="SHOP-CO Store Screenshot" width="800" />
 </p>
 
 A modern e-commerce frontend built with Next.js, Tailwind CSS, and TypeScript.
